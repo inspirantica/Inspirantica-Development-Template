@@ -1,0 +1,39 @@
+# sistema
+.DS_Store
+*.log
+
+# empaquetado local — nunca a git
+dist/
+
+# dependencias del workspace, de apps y de packages
+node_modules/
+apps/*/vendor/
+packages/*/node_modules/
+packages/*/vendor/
+packages/*/dist/
+
+# material pesado — descomentar si source/ supera ~50 MB
+# source/
+
+# secretos — jamás a git, ni en privado
+.env
+
+# datos — suelen ser pesados o personales; solo se versionan README y carpetas
+/data/**
+!/data/**/
+!/data/README.md
+!/data/**/.gitkeep
+
+# base de datos — respaldos y volcados, jamás a git
+/backups/**
+!/backups/**/
+!/backups/README.md
+!/backups/**/.gitkeep
+*.sql
+*.sql.gz
+*.sql.zip
+*.dump
+*.bak
+*.sqlite
+# excepción: el schema dump de Laravel sí se versiona
+!apps/*/database/schema/*.sql
