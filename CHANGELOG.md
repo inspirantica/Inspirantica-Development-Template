@@ -8,6 +8,13 @@ All notable changes to this template. The format is based on
 
 Paths are relative to the root of a project created from the template.
 
+## [1.0.4] - 2026-09-13
+
+### Changed
+- `CLAUDE.md` — New *Domains* section: local and public domain per app, and a rule not to start servers or ports. Claude reads this file every session; it doesn't open `docs/architecture.md` on its own.
+- `docs/architecture.md` — The *Domains* table is replaced by a pointer to `CLAUDE.md`.
+- `README.md` — The description of `architecture.md` no longer mentions domains.
+
 ## [1.0.3] - 2026-09-13
 
 ### Changed

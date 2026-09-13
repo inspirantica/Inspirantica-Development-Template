@@ -6,13 +6,16 @@ A directory structure for development projects: the applications, their
 documentation, source material, data, generated files and backups, each in its
 own place.
 
+Repository: <https://github.com/inspirantica/Inspirantica-Development-Template>
+
 ## Contents
 
     versions/
     ├── 1.0.0/
     ├── 1.0.1/
     ├── 1.0.2/
-    └── 1.0.3/
+    ├── 1.0.3/
+    └── 1.0.4/
         ├── en/    template in English
         └── es/    template in Spanish
 
@@ -25,10 +28,10 @@ The latest version is the first entry in [CHANGELOG.md](CHANGELOG.md).
 
 It is shown at the top of the project's `README.md`:
 
-    > Template: **InspiraLab Templates — Development 1.0.3** (en)
+    > Template: **InspiraLab Templates — Development 1.0.4** (en)
 
 The language in parentheses tells you which folder to compare against, for
-example `versions/1.0.3/en/`.
+example `versions/1.0.4/en/`.
 
 ## Updating a project
 

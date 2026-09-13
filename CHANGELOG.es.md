@@ -8,6 +8,13 @@ siguen el [Versionado Semántico](https://semver.org/lang/es/).
 
 Las rutas son relativas a la raíz de un proyecto creado con la plantilla.
 
+## [1.0.4] - 2026-09-13
+
+### Cambiado
+- `CLAUDE.md` — Nueva sección *Dominios*: dominio local y público por app, y la regla de no arrancar servidores ni puertos. Claude lee este archivo en cada sesión; `docs/architecture.md` no lo abre por su cuenta.
+- `docs/architecture.md` — La tabla de *Dominios* se reemplaza por una referencia a `CLAUDE.md`.
+- `README.md` — La descripción de `architecture.md` ya no menciona los dominios.
+
 ## [1.0.3] - 2026-09-13
 
 ### Cambiado

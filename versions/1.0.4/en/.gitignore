@@ -1,0 +1,41 @@
+# system
+.DS_Store
+*.log
+
+# local packaging — never in git
+dist/
+
+# workspace, app and package dependencies
+node_modules/
+apps/*/vendor/
+packages/*/node_modules/
+packages/*/vendor/
+packages/*/dist/
+
+# heavy material — uncomment if source/ grows beyond ~50 MB
+# source/
+
+# secrets — never in git, not even private
+.env
+.env.local
+.env.bak
+
+# data — often heavy or personal; only README and folders are versioned
+/data/**
+!/data/**/
+!/data/README.md
+!/data/**/.gitkeep
+
+# database — backups and dumps, never in git
+/backups/**
+!/backups/**/
+!/backups/README.md
+!/backups/**/.gitkeep
+*.sql
+*.sql.gz
+*.sql.zip
+*.dump
+*.bak
+*.sqlite
+# exception: Laravel's schema dump is versioned
+!apps/*/database/schema/*.sql
