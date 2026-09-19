@@ -1,6 +1,6 @@
 # {PROYECTO}
 
-> Plantilla: **InspiraLab Templates — Development 1.0.4** (es)
+> Plantilla: **Inspirántica Templates — Development 1.0.4** (es)
 
 Mapa de directorios del proyecto.
 

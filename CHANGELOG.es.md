@@ -8,6 +8,25 @@ siguen el [Versionado Semántico](https://semver.org/lang/es/).
 
 Las rutas son relativas a la raíz de un proyecto creado con la plantilla.
 
+## [2.0.0] - 2026-09-19
+
+### Cambiado
+- `docs/charter.md` → `docs/00_charter.md`; `docs/architecture.md` → `docs/01_architecture.md` — Prefijo numérico para que se lean en orden al arrancar un proyecto. Rompe la ruta de proyectos en 1.x: por eso es mayor.
+- `docs/schema.md` se fusiona dentro de `docs/01_architecture.md` como su sección de apertura *Mapa* (directorios, módulos, cómo se conectan); deja de existir como archivo aparte.
+- `packages/` → `apps/packages/` — Se mueve dentro de `apps/`. Deja de ser "plugins y módulos con ciclo de vida propio": ahora es código compartido entre las apps, con subcarpetas opcionales (`ui/`, `types/`, `lib/`, `config/`, `db/`) documentadas en su nuevo `README.md`. Ninguna se crea por defecto. Rompe la ruta de proyectos en 1.x.
+- `apps/README.md` — Lista `packages/` y aclara que es la excepción: no es una aplicación, no se despliega por su cuenta ni lleva `CHANGELOG.md`.
+- `.gitignore` — Las rutas de dependencias de los paquetes pasan de `packages/*/` a `apps/packages/*/`.
+- `README.md` — La tabla *Directorios* absorbe la fila de `packages/` en la de `apps/`; la tabla *Dentro de `docs/`* usa los nuevos nombres, agrega `02_roadmap.md` y quita la fila de `schema.md`; nueva sección *Dentro de `apps/packages/`*.
+- `sandbox/README.md`, `generated/README.md` — La sección *Organización* deja de ser "sin estructura": ahora cada petición, o cada grupo de cosas similares, va en su propia carpeta y nada queda suelto en la raíz. Es la excepción a la regla de los tres hermanos.
+- `docs/notes/README.md` — Referencia actualizada a los nuevos nombres de archivo.
+
+### Agregado
+- `docs/02_roadmap.md` — Qué sigue: ahora, después, más adelante y lo que se decidió no hacer.
+- `apps/packages/README.md` — Documenta las subcarpetas disponibles y cuándo aplica cada una.
+
+### Eliminado
+- `docs/schema.md` — Su contenido vive ahora en `docs/01_architecture.md`.
+
 ## [1.0.4] - 2026-09-13
 
 ### Cambiado

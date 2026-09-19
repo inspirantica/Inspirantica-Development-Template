@@ -1,4 +1,4 @@
-# InspiraLab Templates — Development
+# Inspirántica Templates — Development
 
 [English](README.md)
 
@@ -15,7 +15,8 @@ Repositorio: <https://github.com/inspirantica/Inspirantica-Development-Template>
     ├── 1.0.1/
     ├── 1.0.2/
     ├── 1.0.3/
-    └── 1.0.4/
+    ├── 1.0.4/
+    └── 2.0.0/
         ├── en/    plantilla en inglés
         └── es/    plantilla en español
 
@@ -29,10 +30,10 @@ La versión más reciente es la primera entrada de [CHANGELOG.es.md](CHANGELOG.e
 
 Aparece al inicio del `README.md` del proyecto:
 
-    > Plantilla: **InspiraLab Templates — Development 1.0.4** (es)
+    > Plantilla: **Inspirántica Templates — Development 2.0.0** (es)
 
 El idioma entre paréntesis indica con qué carpeta comparar, por ejemplo
-`versions/1.0.4/es/`.
+`versions/2.0.0/es/`.
 
 ## Actualizar un proyecto
 

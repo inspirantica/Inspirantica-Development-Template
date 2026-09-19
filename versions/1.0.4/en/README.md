@@ -1,6 +1,6 @@
 # {PROJECT}
 
-> Template: **InspiraLab Templates — Development 1.0.4** (en)
+> Template: **Inspirántica Templates — Development 1.0.4** (en)
 
 Directory map of the project.
 

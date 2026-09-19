@@ -8,6 +8,25 @@ All notable changes to this template. The format is based on
 
 Paths are relative to the root of a project created from the template.
 
+## [2.0.0] - 2026-09-19
+
+### Changed
+- `docs/charter.md` → `docs/00_charter.md`; `docs/architecture.md` → `docs/01_architecture.md` — Numeric prefix so they're read in order when starting a project. Breaks the path for 1.x projects: that's why this is major.
+- `docs/schema.md` merges into `docs/01_architecture.md` as its opening *Map* section (directories, modules, how they connect); it no longer exists as a separate file.
+- `packages/` → `apps/packages/` — Moves inside `apps/`. No longer "plugins and modules with their own lifecycle": now it's code shared across the apps, with optional subfolders (`ui/`, `types/`, `lib/`, `config/`, `db/`) documented in its new `README.md`. None are created by default. Breaks the path for 1.x projects.
+- `apps/README.md` — Lists `packages/` and states it is the exception: not an application, not deployed on its own, no `CHANGELOG.md`.
+- `.gitignore` — The dependency paths for packages change from `packages/*/` to `apps/packages/*/`.
+- `README.md` — The *Directories* table folds the `packages/` row into the `apps/` one; the *Inside `docs/`* table uses the new names, adds `02_roadmap.md` and drops the `schema.md` row; new *Inside `apps/packages/`* section.
+- `sandbox/README.md`, `generated/README.md` — The *Organization* section is no longer "no structure": each request, or each group of similar things, now goes in its own folder and nothing stays loose at the root. This is the exception to the three-siblings rule.
+- `docs/notes/README.md` — Reference updated to the new file names.
+
+### Added
+- `docs/02_roadmap.md` — What's next: now, next, later, and what was decided against.
+- `apps/packages/README.md` — Documents the available subfolders and when each applies.
+
+### Removed
+- `docs/schema.md` — Its content now lives in `docs/01_architecture.md`.
+
 ## [1.0.4] - 2026-09-13
 
 ### Changed
