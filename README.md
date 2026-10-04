@@ -16,7 +16,8 @@ Repository: <https://github.com/inspirantica/Inspirantica-Development-Template>
     ├── 1.0.2/
     ├── 1.0.3/
     ├── 1.0.4/
-    └── 2.0.0/
+    ├── 2.0.0/
+    └── 2.0.1/
         ├── en/    template in English
         └── es/    template in Spanish
 
@@ -29,10 +30,10 @@ The latest version is the first entry in [CHANGELOG.md](CHANGELOG.md).
 
 It is shown at the top of the project's `README.md`:
 
-    > Template: **Inspirántica Templates — Development 2.0.0** (en)
+    > Template: **Inspirántica Templates — Development 2.0.1** (en)
 
 The language in parentheses tells you which folder to compare against, for
-example `versions/2.0.0/en/`.
+example `versions/2.0.1/en/`.
 
 ## Updating a project
 

@@ -8,6 +8,18 @@ siguen el [Versionado Semántico](https://semver.org/lang/es/).
 
 Las rutas son relativas a la raíz de un proyecto creado con la plantilla.
 
+## [2.0.1] - 2026-10-04
+
+### Agregado
+- `CLAUDE.local.md.example` — Plantilla del archivo local, propio de cada máquina: entorno y forma de arranque. Se renombra a `CLAUDE.local.md`, que el `.gitignore` ignora.
+
+### Cambiado
+- `CLAUDE.md` — Nueva sección *Idioma*: el idioma del código, los archivos, las carpetas, la base de datos y los commits se declara aparte del de la documentación y del de la interfaz. Mientras diga `{pendiente}`, hay que preguntar; no se deduce de la conversación ni de la documentación.
+- `CLAUDE.md` — *Dominios* pasa a ser *URLs*, porque una app puede responder en un dominio o en una ruta. Queda una fila de ejemplo en vez de cuatro apps fijas.
+- `CLAUDE.md` — Sale la regla de no arrancar servidores ni puertos: era propia de un entorno, no de la plantilla. Ahora el arranque se declara como dato en `CLAUDE.local.md`.
+- `CLAUDE.md` — La sección *Reglas* fija un techo de 50 líneas y pide clasificar cada regla nueva antes de escribirla: permanente se queda, de entorno va a `CLAUDE.local.md`, momentánea a `docs/ISSUES.md`. Así cada tipo tiene destino y migrar de entorno es reemplazar un archivo. Sale el comentario sobre qué se deduce del código.
+- `.gitignore` — Ignora `CLAUDE.local.md`.
+
 ## [2.0.0] - 2026-09-19
 
 ### Cambiado

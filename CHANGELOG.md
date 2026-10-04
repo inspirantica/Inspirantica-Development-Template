@@ -8,6 +8,18 @@ All notable changes to this template. The format is based on
 
 Paths are relative to the root of a project created from the template.
 
+## [2.0.1] - 2026-10-04
+
+### Added
+- `CLAUDE.local.md.example` — Template for the machine-specific local file: environment and how the app is started. Rename it to `CLAUDE.local.md`, which `.gitignore` ignores.
+
+### Changed
+- `CLAUDE.md` — New *Language* section: the language of code, files, folders, database and commits is declared separately from that of the documentation and the interface. While it says `{pending}`, ask; it is not inferred from the conversation or the documentation.
+- `CLAUDE.md` — *Domains* becomes *URLs*, since an app may answer at a domain or at a path. One example row instead of four fixed apps.
+- `CLAUDE.md` — The rule against starting servers or ports is gone: it belonged to one environment, not to the template. Startup is now declared as data in `CLAUDE.local.md`.
+- `CLAUDE.md` — The *Rules* section sets a 50-line ceiling and asks for every new rule to be classified before being written: permanent stays, environment goes to `CLAUDE.local.md`, momentary to `docs/ISSUES.md`. Each kind now has a destination, and migrating environments means replacing one file. The comment about what can be inferred from the code is gone.
+- `.gitignore` — Ignores `CLAUDE.local.md`.
+
 ## [2.0.0] - 2026-09-19
 
 ### Changed

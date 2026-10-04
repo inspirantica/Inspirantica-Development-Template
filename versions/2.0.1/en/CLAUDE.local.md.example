@@ -1,0 +1,6 @@
+# Local — {PROJECT}
+
+Rename this file to `CLAUDE.local.md`. It stays out of git: it is machine-specific.
+
+Environment: {FlyEnv / Docker / Valet / shared server}
+Startup: {command, or "already served; don't start anything"}
