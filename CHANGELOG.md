@@ -8,6 +8,11 @@ All notable changes to this template. The format is based on
 
 Paths are relative to the root of a project created from the template.
 
+## [2.0.2] - 2026-12-18
+
+### Changed
+- `docs/decisions/README.md` — New rule: a decision records a moment and does not bind the future. It was made with what was known then and for that version of the project; being written down does not keep it in force. It complements the rule that an accepted decision is never rewritten: the document is immutable, its content is not a permanent constraint.
+
 ## [2.0.1] - 2026-10-04
 
 ### Added

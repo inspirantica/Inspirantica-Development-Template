@@ -8,6 +8,11 @@ siguen el [Versionado Semántico](https://semver.org/lang/es/).
 
 Las rutas son relativas a la raíz de un proyecto creado con la plantilla.
 
+## [2.0.2] - 2026-12-18
+
+### Cambiado
+- `docs/decisions/README.md` — Nueva regla: una decisión registra un momento y no obliga al futuro. Se tomó con lo que se sabía entonces y para esa versión del proyecto; que esté escrita no la mantiene vigente. Complementa a la regla de que una decisión aceptada no se reescribe: el documento es inmutable, su contenido no es una restricción permanente.
+
 ## [2.0.1] - 2026-10-04
 
 ### Agregado

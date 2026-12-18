@@ -1,0 +1,6 @@
+# Local — {PROYECTO}
+
+Renombra este archivo a `CLAUDE.local.md`. No va a git: es de esta máquina.
+
+Entorno: {FlyEnv / Docker / Valet / servidor compartido}
+Arranque: {comando, o "ya está servido; no arranques nada"}
